@@ -11,6 +11,7 @@ This is a community-maintained list of resources that the [CI4CC organization](c
 - [CTRP Clinical Trials API](https://clinicaltrialsapi.cancer.gov) - json-based API that includes [CTRP](https://www.cancer.gov/about-nci/organization/ccct/ctrp)-based clinical trials information, enriched with [NCI thesaurus](https://ncit.nci.nih.gov/) entries. - [API]
 - [EU Clinical Trials Register](https://www.clinicaltrialsregister.eu/) - The EU Clinical Trials Register contains information on interventional clinical trials on medicines conducted in the European Union (EU), or the European Economic Area (EEA) which started after 1 May 2004. - [Database, API]
 - [OpenTrials.net](https://opentrials.net/) - Open database and API that is currently hosting data from ClinicalTrials.gov, [WHO ITCRP](http://www.who.int/ictrp/), and [the EU Clinical Trials Register](https://www.clinicaltrialsregister.eu/). - [Database, API]
+- [Trialleaf](https://trialleaf.com) - Clinical trials from ClinicalTrials.gov and the EU Clinical Trials Information System (CTIS) mapped to 168 indications and their sponsors, de-duplicated across registries, with published coverage and precision per indication. Indication pages are free; reports are paid. - [Database]
 - [WHO International Clinical Trials Registry Platform (ICTRP)](http://apps.who.int/trialsearch/Default.aspx) - Search for clinical trials at the ICTRP. - [Database, API] 
 
 ### Policies and Standards
